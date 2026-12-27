@@ -11,3 +11,6 @@
 
 ## 1.3 (27/12/2026)
 - Vidéos et Simulation : une fenêtre avec l’étiquette du lien, même lorsqu’il n’y en a qu’un.
+
+## 1.4 (27/12/2026)
+- CH4 (TP11) et PH4 (TP10) : les grilles d’évaluation ouvrent les pages interactives.
