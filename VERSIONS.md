@@ -5,3 +5,6 @@
 
 ## 1.1 (27/12/2026)
 - CH2 : fiole jaugée à la place de l’erlenmeyer sur l’icône du chapitre.
+
+## 1.2 (27/12/2026)
+- Fiole jaugée : « 100 mL » lisible (reflet retiré).
