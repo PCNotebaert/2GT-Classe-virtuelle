@@ -26,3 +26,6 @@
 
 ## 1.8 (28/12/2026)
 - Sur l’ordinateur de l’enseignant : documents et vidéos dans une fenêtre flottante par-dessus la classe virtuelle (lecteur seul pour les vidéos). Une fenêtre bloquée ne remplace plus la page.
+
+## 1.9 (28/12/2026)
+- Fenêtre flottante : boutons de zoom et « Enregistrer » pour les PDF. Le reste est inchangé.
