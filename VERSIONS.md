@@ -40,3 +40,6 @@
 
 ## 1.12 (28/12/2026)
 - CH1 (TP2) : la grille d’évaluation ouvre la page interactive.
+
+## 1.13 (28/12/2026)
+- Grilles d’évaluation des TP1, TP3, TP4, TP5, TP6, TP7 et TP9 : les liens ouvrent les pages interactives.
