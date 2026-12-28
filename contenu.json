@@ -1,5 +1,18 @@
 {
- "chapitres": {},
+ "chapitres": {
+  "PH4": {
+   "tuiles": {
+    "outils": {
+     "id": "outils",
+     "nom": "Outils",
+     "vis": true,
+     "mode": "fen",
+     "fen": "f-outils",
+     "ico": "outils"
+    }
+   }
+  }
+ },
  "fenetres": {
   "f-PH4-sim": [
    {
@@ -33,6 +46,72 @@
     "vis": true,
     "url": "https://www.pccl.fr/physique_chimie_college_lycee/lycee/seconde/tracer_representer_vecteur_vitesse_flash.htm",
     "onglet": false
+   }
+  ],
+  "f-outils": [
+   {
+    "id": "calculatrice",
+    "nom": "Calculatrice",
+    "note": "simulateur NumWorks",
+    "vis": true,
+    "url": "https://www.numworks.com/fr/simulateur/",
+    "onglet": true
+   },
+   {
+    "id": "python",
+    "nom": "Python",
+    "note": "Edupython",
+    "vis": true,
+    "url": "https://delasallelille-my.sharepoint.com/:u:/g/personal/gregory_notebaert_lasallelille_com/IQDV9e9mbG3nT5QH9K69jy3RAcV4Tlk5urDqkh2CJBzOfIA?e=EOi1dD",
+    "onglet": true
+   },
+   {
+    "id": "regressi",
+    "nom": "Régressi",
+    "note": "téléchargement",
+    "vis": true,
+    "url": "https://delasallelille-my.sharepoint.com/:u:/g/personal/gregory_notebaert_lasallelille_com/EbhGPZYKI6xDtYcqKwlZeq4By8kdiN4OpHSNIxmQ7ydchg?e=dcbOom",
+    "onglet": true
+   },
+   {
+    "id": "tableau-periodique",
+    "nom": "Tableau périodique",
+    "note": "Ptable",
+    "vis": true,
+    "url": "https://ptable.com/?lang=fr#Propri%C3%A9t%C3%A9s",
+    "onglet": false
+   },
+   {
+    "id": "molecules",
+    "nom": "Molécules",
+    "note": "MolView · nouvel onglet",
+    "vis": true,
+    "url": "https://molview.org/",
+    "onglet": true
+   },
+   {
+    "id": "schemas-de-laboratoire",
+    "nom": "Schémas de laboratoire",
+    "note": "Chemix · nouvel onglet",
+    "vis": true,
+    "url": "https://chemix.org/",
+    "onglet": true
+   },
+   {
+    "id": "avogadro",
+    "nom": "Avogadro",
+    "note": "téléchargement",
+    "vis": true,
+    "url": "https://delasallelille-my.sharepoint.com/:u:/g/personal/gregory_notebaert_lasallelille_com/ESXvyWzpfN1NsqdjoTorY6QB-EtyTF0d_3PjL37_F4fjKQ?e=O7bSMK",
+    "onglet": true
+   },
+   {
+    "id": "fichiers-flash",
+    "nom": "Fichiers Flash",
+    "note": "lecteur Ruffle · nouvel onglet",
+    "vis": true,
+    "url": "https://ruffle.rs/demo/",
+    "onglet": true
    }
   ]
  }
