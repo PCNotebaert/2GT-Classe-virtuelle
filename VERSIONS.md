@@ -14,3 +14,6 @@
 
 ## 1.4 (27/12/2026)
 - CH4 (TP11) et PH4 (TP10) : les grilles d’évaluation ouvrent les pages interactives.
+
+## 1.5 (28/12/2026)
+- Liens : les documents OneDrive s’ouvrent dans une petite fenêtre (nouvel onglet sur téléphone), car SharePoint refuse l’affichage dans une autre page ; les vidéos et simulations restent dans la pop-up, sur ordinateur comme sur téléphone.
