@@ -1,1 +1,39 @@
-{"chapitres":{},"fenetres":{}}
+{
+ "chapitres": {},
+ "fenetres": {
+  "f-PH4-sim": [
+   {
+    "id": "ad-simplicio-et-salviati",
+    "nom": "AD : Simplicio et Salviati",
+    "note": "PDF",
+    "vis": true,
+    "url": "https://delasallelille-my.sharepoint.com/:b:/g/personal/gregory_notebaert_lasallelille_com/EQGY_CduWvtDiVyfw0xJw6YBXxTlTtiqM6MJZr2AE4ll4w?e=YJQCJB",
+    "onglet": false
+   },
+   {
+    "id": "mouvement-rectiligne-accelere",
+    "nom": "Mouvement rectiligne accéléré",
+    "note": "simulation",
+    "vis": true,
+    "url": "https://www.pccl.fr/physique_chimie_college_lycee/lycee/seconde/chronophotographie_mouvement_accelere_flash.htm",
+    "onglet": false
+   },
+   {
+    "id": "mouvement-rectiligne-uniforme",
+    "nom": "Mouvement rectiligne uniforme",
+    "note": "simulation",
+    "vis": true,
+    "url": "https://www.pccl.fr/physique_chimie_college_lycee/lycee/seconde/chronophotographie_mouvement_uniforme_flash.htm",
+    "onglet": false
+   },
+   {
+    "id": "tracer-un-vecteur-vitesse",
+    "nom": "Tracer un vecteur vitesse",
+    "note": "simulation",
+    "vis": true,
+    "url": "https://www.pccl.fr/physique_chimie_college_lycee/lycee/seconde/tracer_representer_vecteur_vitesse_flash.htm",
+    "onglet": false
+   }
+  ]
+ }
+}
