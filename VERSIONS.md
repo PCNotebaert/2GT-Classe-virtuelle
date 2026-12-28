@@ -20,3 +20,6 @@
 
 ## 1.6 (28/12/2026)
 - Nouveau lien de partage pour la fiche pratique FP1 (verrerie et matériel de laboratoire).
+
+## 1.7 (28/12/2026)
+- Sur l’ordinateur de l’enseignant (clé de publication gardée, ou case cochée en administration), les documents OneDrive s’ouvrent de nouveau dans la pop-up. Pour les élèves, rien ne change.
